@@ -1,5 +1,7 @@
 # Forecasting LLM traffic with uncertainty, and what it means for scaling
 
+Rebecca Sherwood, beccabailey@outlook.com
+
 **Question:** if an autoscaler provisions for the upper end of a forecast range,
 does it do better than one forecast plus a tuned safety buffer?
 
