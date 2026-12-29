@@ -1,0 +1,25 @@
+policy,overload_pct,replica_hours,days
+baseline + buffer,3.0,1939.872456140351,all test days
+baseline + buffer,5.0,1849.9166666666665,all test days
+quantile regression + buffer,3.0,1803.778,all test days
+quantile regression + buffer,5.0,1753.5777777777778,all test days
+Prophet + buffer,3.0,1799.037650273224,all test days
+Prophet + buffer,5.0,1747.4871273712738,all test days
+quantile upper bound,3.0,1751.2032352941176,all test days
+quantile upper bound,5.0,1699.5564102564103,all test days
+baseline + buffer,3.0,1000.0086666666667,2024-05-15
+baseline + buffer,5.0,949.4239130434783,2024-05-15
+quantile regression + buffer,3.0,922.8548484848485,2024-05-15
+quantile regression + buffer,5.0,901.5872549019608,2024-05-15
+Prophet + buffer,3.0,915.9123529411764,2024-05-15
+Prophet + buffer,5.0,894.3970588235294,2024-05-15
+quantile upper bound,3.0,896.7678095238095,2024-05-15
+quantile upper bound,5.0,870.9216666666666,2024-05-15
+baseline + buffer,3.0,939.4585185185185,2024-05-16
+baseline + buffer,5.0,901.3938095238095,2024-05-16
+quantile regression + buffer,3.0,880.9418518518518,2024-05-16
+quantile regression + buffer,5.0,849.9459595959595,2024-05-16
+Prophet + buffer,3.0,867.4961240310078,2024-05-16
+Prophet + buffer,5.0,844.0221311475409,2024-05-16
+quantile upper bound,3.0,854.3410101010102,2024-05-16
+quantile upper bound,5.0,827.8227272727273,2024-05-16
